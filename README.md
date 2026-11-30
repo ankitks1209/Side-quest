@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/artwork/sidequest-cover-mobile.svg">
+  <img src="docs/artwork/sidequest-cover.svg" alt="SideQuest: a little more world. An editorial cobalt and graphite trail-marker illustration. Your next adventure is outside this app.">
+</picture>
+
 # SideQuest
 
 **Your next adventure is outside this app.**
@@ -17,6 +22,11 @@ Built for the [DEV/Hacktoberfest 2026 Week 1 “Touch Grass” challenge](https:
 5. See your discoveries, verification receipt and measured **Away Ratio**.
 
 Exactly five primary screens: Landing → Quest Setup → Quest (including active state) → Evidence → Completion. No account, maps, GPS or exact location is required.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/artwork/sidequest-flow-mobile.svg">
+  <img src="docs/artwork/sidequest-flow.svg" alt="SideQuest flow: approved mission, safe off-screen observation, then self-reports and one Gemini photo check. Uncertain or unavailable verification still permits completion; the receipt includes app-visibility Away Ratio, not device-wide screen time. No sample results shown.">
+</picture>
 
 ## AI with a small, explicit job
 
