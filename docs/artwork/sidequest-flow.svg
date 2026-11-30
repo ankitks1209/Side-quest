@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="790" viewBox="0 0 640 790" role="img" aria-labelledby="title desc">
+<title id="title">SideQuest mission to completion receipt</title><desc id="desc">Gemma proposes a mission accepted by application checks, with a validated curated fallback after two failures. Begin and observe safely away from the screen. Return, self-report and check one photo with Gemini. Uncertain or unavailable verification permits completion without counting the photo. The receipt includes discoveries, photo outcome and visibility-based Away Ratio. No sample results are shown.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}.display{font-family:Georgia,'Times New Roman',serif}.ink{fill:#20221F}.paper{fill:#F3F0E8}.blue{fill:#2848CD}.rust{fill:#9E3D25}</style>
+<rect width="640" height="790" fill="#F3F0E8"/>
+<path d="M28 57H612" stroke="#20221F" stroke-opacity=".25"/>
+<text x="30" y="36" class="rust" font-size="18" letter-spacing="1">SIDEQUEST / THE OUTDOOR LOOP</text>
+<text x="28" y="110" class="display ink" font-size="43">A mission. Then, the world.</text>
+<path d="M54 165V594" stroke="#2848CD" stroke-width="2"/>
+<g fill="#2848CD"><circle cx="54" cy="165" r="23"/><circle cx="54" cy="327" r="23"/><circle cx="54" cy="491" r="23"/></g>
+<g fill="#F3F0E8" font-size="21" text-anchor="middle"><text x="54" y="173">1</text><text x="54" y="335">2</text><text x="54" y="499">3</text></g>
+<text x="94" y="173" class="display ink" font-size="35">Read your mission</text>
+<text x="94" y="209" class="ink" font-size="23">Gemma → app-side approval</text>
+<text x="94" y="241" class="ink" font-size="23">2–3 tasks · exactly one photo task</text>
+<text x="94" y="275" class="rust" font-size="20">Rejected twice? Validated curated fallback.</text>
+<text x="94" y="335" class="display ink" font-size="35">Begin. Put the phone away.</text>
+<text x="94" y="371" class="ink" font-size="23">Observe from safe public paths.</text>
+<text x="94" y="403" class="ink" font-size="23">Skip anything unsafe.</text>
+<path d="M94 430H593" stroke="#20221F" stroke-opacity=".2" stroke-dasharray="3 5"/>
+<text x="94" y="499" class="display ink" font-size="35">Return with a discovery</text>
+<text x="94" y="535" class="ink" font-size="23">Self-report tasks + Gemini photo check</text>
+<text x="94" y="567" class="rust" font-size="21">Uncertain or unavailable? You can still finish.</text>
+<path d="M30 600H610V757H30Z" fill="#20221F"/>
+<text x="49" y="633" class="paper" font-size="19">COMPLETION RECEIPT / NO SAMPLE RESULTS</text>
+<text x="49" y="671" class="paper" font-size="24">Discoveries + photo outcome + Away Ratio</text>
+<text x="49" y="707" class="paper" font-size="21">Away Ratio = estimated away / elapsed time</text>
+<text x="49" y="738" class="paper" font-size="19">App visibility · not device-wide screen time</text>
+<path d="M.5.5H639.5V789.5H.5Z" fill="none" stroke="#20221F" stroke-opacity=".25"/>
+</svg>
